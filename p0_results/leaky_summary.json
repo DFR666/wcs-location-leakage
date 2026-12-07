@@ -1,0 +1,60 @@
+{
+  "protocol": "leaky",
+  "split_dir": "images_split",
+  "summary": [
+    {
+      "config": "baseline",
+      "n_seeds": 3,
+      "accuracy_mean": 0.9643888354186719,
+      "accuracy_std": 0.0022003757715087675,
+      "macro_f1_mean": 0.8934577297863687,
+      "macro_f1_std": 0.006406613232848262
+    },
+    {
+      "config": "hierarchical",
+      "n_seeds": 3,
+      "accuracy_mean": 0.9481552775104266,
+      "accuracy_std": 0.010216433358996552,
+      "macro_f1_mean": 0.8511185357933112,
+      "macro_f1_std": 0.026340003611310236
+    }
+  ],
+  "per_run": [
+    [
+      "baseline",
+      123,
+      0.9613,
+      0.8848
+    ],
+    [
+      "baseline",
+      2024,
+      0.9663,
+      0.9001
+    ],
+    [
+      "baseline",
+      42,
+      0.9655,
+      0.8954
+    ],
+    [
+      "hierarchical",
+      123,
+      0.9357,
+      0.8261
+    ],
+    [
+      "hierarchical",
+      2024,
+      0.9607,
+      0.8875
+    ],
+    [
+      "hierarchical",
+      42,
+      0.948,
+      0.8397
+    ]
+  ]
+}

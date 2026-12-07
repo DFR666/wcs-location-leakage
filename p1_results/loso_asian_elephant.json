@@ -1,0 +1,100 @@
+{
+  "part": "loso",
+  "n_folds": 11,
+  "asian_recall_mean": 0.9741176470588235,
+  "asian_recall_std": 0.07573899321219205,
+  "asian_recall_min": 0.7352941176470589,
+  "asian_recall_max": 1.0,
+  "asian_f1_mean": 0.975327692593421,
+  "asian_f1_std": 0.043781116750235854,
+  "folds": [
+    {
+      "held_out_site": "0035",
+      "n_test_asian": 10,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 587.4
+    },
+    {
+      "held_out_site": "0036",
+      "n_test_asian": 26,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 0.9423076923076923,
+      "asian_f1": 0.9454545454545454,
+      "seconds": 584.7
+    },
+    {
+      "held_out_site": "0325",
+      "n_test_asian": 41,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 0.9878048780487805,
+      "asian_f1": 0.9879518072289156,
+      "seconds": 578.8
+    },
+    {
+      "held_out_site": "0326",
+      "n_test_asian": 65,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 0.9769230769230769,
+      "asian_f1": 0.9774436090225563,
+      "seconds": 551.7
+    },
+    {
+      "held_out_site": "0327",
+      "n_test_asian": 50,
+      "asian_recall": 0.98,
+      "balanced_accuracy": 0.97,
+      "asian_f1": 0.9702970297029703,
+      "seconds": 574.6
+    },
+    {
+      "held_out_site": "0328",
+      "n_test_asian": 70,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 550.4
+    },
+    {
+      "held_out_site": "0329",
+      "n_test_asian": 12,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 595.9
+    },
+    {
+      "held_out_site": "0330",
+      "n_test_asian": 8,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 593.4
+    },
+    {
+      "held_out_site": "0400",
+      "n_test_asian": 4,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 589.3
+    },
+    {
+      "held_out_site": "0407",
+      "n_test_asian": 34,
+      "asian_recall": 0.7352941176470589,
+      "balanced_accuracy": 0.8676470588235294,
+      "asian_f1": 0.847457627118644,
+      "seconds": 592.3
+    },
+    {
+      "held_out_site": "0408",
+      "n_test_asian": 3,
+      "asian_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "asian_f1": 1.0,
+      "seconds": 591.7
+    }
+  ]
+}

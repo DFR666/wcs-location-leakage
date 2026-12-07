@@ -1,0 +1,47 @@
+{
+  "part": "qual",
+  "seed": 42,
+  "baseline": {
+    "asian_recall": 0.9833333333333333,
+    "overall_accuracy": 0.9901315789473685
+  },
+  "occlusion": {
+    "center25": {
+      "masked_area_fraction": 0.25,
+      "asian_recall": 0.5333333333333333,
+      "overall_accuracy": 0.9872076023391813,
+      "asian_recall_drop": -0.44999999999999996,
+      "overall_accuracy_drop": -0.0029239766081872176
+    },
+    "border25": {
+      "masked_area_fraction": 0.25,
+      "asian_recall": 0.6666666666666666,
+      "overall_accuracy": 0.9769736842105263,
+      "asian_recall_drop": -0.31666666666666665,
+      "overall_accuracy_drop": -0.013157894736842146
+    },
+    "random25": {
+      "masked_area_fraction": 0.25,
+      "asian_recall": 0.55,
+      "overall_accuracy": 0.9879385964912281,
+      "asian_recall_drop": -0.43333333333333324,
+      "overall_accuracy_drop": -0.002192982456140413
+    },
+    "border75": {
+      "masked_area_fraction": 0.75,
+      "asian_recall": 0.0,
+      "overall_accuracy": 0.9780701754385965,
+      "asian_recall_drop": -0.9833333333333333,
+      "overall_accuracy_drop": -0.01206140350877194
+    }
+  },
+  "gradcam_center_mass": {
+    "n_images": 120,
+    "mean": 0.2159231435507536,
+    "std": 0.0663882703764921,
+    "median": 0.20859673619270325,
+    "share_below_0p25": 0.75
+  },
+  "note": "center_fraction 为 Grad-CAM 质量落在中央 50% 框内的比例；中央框面积仅占全图 25%，若模型只关注动物主体，该值应明显高于 0.25，均匀分布时为 0.25，明显低于 0.25 表示注意力被推向外围。遮挡实验中 center25 / border25 / random25 遮挡面积与形状完全相同（25%、方框），仅位置不同；border25 掉分显著大于另外两者，才可归因于背景依赖而非遮挡面积效应。",
+  "occlusion_design": "等面积对照：center25 vs border25 vs random25 均为 25% 面积方框，border75(75%) 仅作参考，不应单独用于归因。"
+}

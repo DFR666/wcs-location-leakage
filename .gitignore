@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model checkpoints (large, reproducible)
+*.pth
+*.pt
+*.ckpt
+
+# Raw images and derived split directories (obtainable from LILA BC; see README)
+images/
+images_split/
+allclass_site_split/
+elephant_site_split/
+_smoke_backup/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local scratch
+runs/
+*.log

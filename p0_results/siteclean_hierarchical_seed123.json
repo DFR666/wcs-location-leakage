@@ -1,0 +1,65 @@
+{
+  "config": "hierarchical",
+  "seed": 123,
+  "protocol": "siteclean",
+  "split_dir": "allclass_site_split",
+  "test_accuracy": 0.8790338164251208,
+  "test_macro_f1": 0.6497099179782923,
+  "per_class": {
+    "100": {
+      "precision": 0.6727272727272727,
+      "recall": 0.43023255813953487,
+      "f1-score": 0.524822695035461,
+      "support": 86.0
+    },
+    "119": {
+      "precision": 0.55,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.41509433962264153,
+      "support": 33.0
+    },
+    "127": {
+      "precision": 0.625,
+      "recall": 0.45248868778280543,
+      "f1-score": 0.5249343832020997,
+      "support": 221.0
+    },
+    "128": {
+      "precision": 0.5238095238095238,
+      "recall": 0.5866666666666667,
+      "f1-score": 0.5534591194968553,
+      "support": 150.0
+    },
+    "149": {
+      "precision": 0.38345864661654133,
+      "recall": 0.85,
+      "f1-score": 0.5284974093264249,
+      "support": 60.0
+    },
+    "154": {
+      "precision": 0.7571428571428571,
+      "recall": 0.8548387096774194,
+      "f1-score": 0.803030303030303,
+      "support": 62.0
+    },
+    "24": {
+      "precision": 0.916076845298281,
+      "recall": 0.9602543720190779,
+      "f1-score": 0.9376455368693403,
+      "support": 1887.0
+    },
+    "90": {
+      "precision": 0.9251254341952914,
+      "recall": 0.8957399103139013,
+      "f1-score": 0.9101955572432124,
+      "support": 2676.0
+    }
+  },
+  "train_seconds": 4698.3,
+  "routing": {
+    "frac_routed_to_stage2": 0.5263768115942029,
+    "stage1_elephant_recall": 0.9166666666666666,
+    "stage1_elephant_precision": 0.920704845814978,
+    "n_test_images": 5175
+  }
+}

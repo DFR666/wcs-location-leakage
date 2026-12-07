@@ -84,8 +84,14 @@ single NVIDIA RTX 4060 Laptop GPU (8 GB). All runs completed in under 15 GPU-hou
 
 ## Citation
 
-If you use this code or the splits, please cite the manuscript. A Zenodo DOI will be added here
-once the archive is published.
+If you use this code or the splits, please cite:
+
+> Dong, F. (2026). *Location leakage, not cascade architecture, explains apparent gains in
+> camera-trap species classification*. Zenodo. https://doi.org/10.5281/zenodo.24948961
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24948961.svg)](https://doi.org/10.5281/zenodo.24948961)
+
+Version v1.0.0 is archived at https://doi.org/10.5281/zenodo.24948962.
 
 ## Licence
 

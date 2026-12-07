@@ -209,7 +209,7 @@ The interventions that improved performance were the input resolution and, to a 
 
 ## Data and code availability
 
-The WCS Camera Traps images are publicly available from LILA BC [8]. The site-level split manifest, training code, per-seed result files and figure-generation scripts supporting this study will be deposited in a public repository and archived on Zenodo. The split can be reconstructed from the filename convention described in Section 2.2; the full site-to-partition assignment is provided as supplementary material.
+The WCS Camera Traps images are publicly available from LILA BC [8]. The site-level split manifest, training code, per-seed result files and figure-generation scripts supporting this study are available at https://github.com/DFR666/wcs-location-leakage and archived on Zenodo under the concept DOI https://doi.org/10.5281/zenodo.24948961 (version v1.0.0: https://doi.org/10.5281/zenodo.24948962). The split can be reconstructed from the filename convention described in Section 2.2; the complete site-to-partition assignment is provided as `site_assignment.csv`.
 
 ## Acknowledgements
 
